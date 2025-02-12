@@ -12,5 +12,19 @@ In dance competitions there are 'heats' in other words a set (small or large) of
 - After sorting use these built heats to create excel sheets as output
 
 
-## Files
-- FreeStylePlannerMain.py, main driver file starts the process
+## Config Files
+- init.py, contains global variables, configuration, and settings
+
+## Process Files
+- FreeStylePlannerMain.py, main driver file starts the process.
+- methods.py, input data partitioning and other helper methods.
+### Selection
+- selection.py, base selection algorithm.
+- selection_single.py, selection for a heat with only single + instructor
+- selection_couple.py, selection for a heat with only couples
+- selection_alltype.py, selection for a heat with both single + instructor and couples
+
+### Object/Class Files
+- Heat.py, defines heat and heatlist objects
+- Structures.py, defines conflict instances these are used to log a conflict to solve later if needed.
+- Conflitlog.py, defines the conflict log this holds conflict data to be solved later if there is no answer with the current heat list.
