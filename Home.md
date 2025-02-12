@@ -14,7 +14,7 @@ In dance competitions there are 'heats' in other words a set (small or large) of
    - Backfill will empty an incomplete heat to even out the numbers if possible
 - After sorting use these built heats to create excel sheets as output
 
-#Files
+# Files
 ## Config Files
 - init.py, contains global variables, configuration, and settings
 
