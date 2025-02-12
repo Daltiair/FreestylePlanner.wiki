@@ -3,7 +3,7 @@ Generate a randomized list of Heats for dance competitions sorted by user a defi
 
 In dance competitions there are 'heats' in other words a set (small or large) of couples dance at a time. These couples are judged and then another 'heat' will take the floor there can even be multiple ballrooms in play at the same time. These 'heats' can be created on a variety of dimensions (age, skill, amateur, ProAm). Depending on the number of competitors, the creation and sorting of competitors to a heat as well as number of heats can be quite time consuming and prone to errors.
 
-## High Level Execution
+# High Level Execution
 - Partition input data into separate data structures from Excel input file
 - Generate blank pandas dataframes for each competitor to hold their individual heat data
 - Loop over contest/events, sort contestants based partition metrics, randomly assign contestants
@@ -14,7 +14,7 @@ In dance competitions there are 'heats' in other words a set (small or large) of
    - Backfill will empty an incomplete heat to even out the numbers if possible
 - After sorting use these built heats to create excel sheets as output
 
-
+#Files
 ## Config Files
 - init.py, contains global variables, configuration, and settings
 
